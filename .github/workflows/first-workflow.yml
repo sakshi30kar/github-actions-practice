@@ -13,6 +13,9 @@ jobs:
       JOB_NAME: GitHub Actions Practice
 
     steps:
+
+      - name: Display repository variable
+        run: echo "Environment is ${{ vars.ENVIRONMENT }}"
       - name: Display global variable
         run: echo "${{ env.GREETING }}"
 
