@@ -9,6 +9,17 @@ jobs:
   test:
     runs-on: ubuntu-latest
 
+    env:
+      JOB_NAME: GitHub Actions Practice
+
     steps:
-      - name: Display message
+      - name: Display global variable
         run: echo "${{ env.GREETING }}"
+
+      - name: Display job variable
+        run: echo "${{ env.JOB_NAME }}"
+
+      - name: Display step variable
+        env:
+          MESSAGE: Learning CI/CD
+        run: echo "${{ env.MESSAGE }}"
