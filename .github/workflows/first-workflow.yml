@@ -2,10 +2,13 @@ name: First Workflow
 
 on: workflow_dispatch
 
+env:
+  GREETING: Hello Sakshi
+
 jobs:
   test:
     runs-on: ubuntu-latest
 
     steps:
       - name: Display message
-        run: echo "Hello GitHub Actions"
+        run: echo "${{ env.GREETING }}"
